@@ -13,8 +13,8 @@
     "validate": "npm-run-all --parallel format:check lint:check types:check"
   },
   "engines": {
-    "node": "22.15.0",
-    "npm": "10.9.2"
+    "node": ">=22.15.0",
+    "npm": ">=10.9.2"
   },
   "dependencies": {
     "next": "15.3.2",
